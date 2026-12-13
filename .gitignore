@@ -11,5 +11,4 @@ DerivedData/
 *.app
 .idea/
 __pycache__/
-config.bat
 node_modules
