@@ -12,4 +12,5 @@ DerivedData/
 .idea/
 __pycache__/
 node_modules
-config.bat
+.env
+.env.*
